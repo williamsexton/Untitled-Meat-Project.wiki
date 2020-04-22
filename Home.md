@@ -99,7 +99,6 @@ has many products through order inclusions
 | id            | integer       | primary-key, unique |
 |   set_id     | integer      |   not null, foreign_key     |
 |product_id     | integer       |    not null, foreign_key |
-|body           | text       |    not null |
 |created_at           | timestamp       |    not null |
 |updated_at           | timestamp       |    not null |
 
