@@ -1,6 +1,6 @@
 Welcome to the Meat-Website-Fullstack-Project wiki!
 
-# Users
+# `users`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -21,7 +21,7 @@ has many subscribed-products through subscriptions
 has many ordered-products through orders
 
 
-# Products
+# `products`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -37,7 +37,7 @@ has_many order-inclusions
 has_many subscriptions
 
 
-# Testimonials
+# `testimonials`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -51,7 +51,7 @@ unique index on [user_id, product_id]
 belongs to user,
 belongs to product
 
-# Box
+# `boxes`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -66,7 +66,7 @@ has many box_inclusions
 has many prooducts(and sets) through box_inclusions
 
 
-# sets
+# `sets`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -78,7 +78,7 @@ belongs to box
 has many set inclusions
 has many products through set inclusions
 
-# orders
+# `orders`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -93,7 +93,7 @@ has many products through order inclusions
 
 
 
-# set-inclusions
+# `set_inclusions`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -108,7 +108,7 @@ belongs to sets
 belongs to products
 
 
-# Box-inclusions
+# `box_inclusions`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -122,7 +122,7 @@ POLYMORMPIC JOINS TABLE
 belongs to box
 belongs to set/product (polymorph)
 
-# order-inclusions
+# `order_inclusions`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
@@ -136,7 +136,7 @@ joins table
 belongs to order
 belongs to product
 
-# subscriptions
+# `subscriptions`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | id            | integer       | primary-key, unique |
