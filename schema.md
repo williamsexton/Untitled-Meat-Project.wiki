@@ -92,22 +92,6 @@ unique index on user_id,
 `has_many :products through order inclusions`
 
 
-
-# `set_inclusions`
-| table-name        | data-type           | details  |
-| ------------- |:-------------:| -----:|
-| `id`            | integer       | primary-key, unique |
-|   `set_id`     | integer      |   not null, foreign_key     |
-|`product_id`     | integer       |    not null, foreign_key |
-|`created_at`           | timestamp       |    not null |
-|`updated_at`           | timestamp       |    not null |
-
-joins table
-index on set_id, product_id
-`belongs_to :sets`
-`belongs_to :products`
-
-
 # `box_inclusions`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
@@ -122,18 +106,20 @@ POLYMORMPIC JOINS TABLE
 `belongs_to :box`
 `belongs_to :set/product` (polymorph)
 
-# `order_inclusions`
+# `inclusions`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | primary-key, unique |
-|   `order_id`     | integer      |   not null, foreign key      |
-|`product_id`     | integer       |    not null, foreign_key |
-|`created_at`           | timestamp       |    not null |
-|`updated_at`           | timestamp       |    not null |
+|   `product_id`     | integer      |   not null, foreign_key      |
+|`productable_id`     | integer       |    not null, foreign_key |
+|   `productable_type`| string      |   not null      |
+|`created_at`      | timestamp       |    not null |
+|`updated_at`      | timestamp       |    not null |
 
-joins table
-`belongs_to :order`
+POLYMORMPIC JOINS TABLE
 `belongs_to :product`
+`belongs_to :set/category/order` (polymorph)
+
 
 # `subscriptions`
 | table-name        | data-type           | details  |
