@@ -15,12 +15,6 @@ Here is the structure of our components
 inside of the main component you have all of this going on
 
 - `/`
-    - `HomePage`
-- `/login`
-    - `SessionForm`
-- `/signup`
-    - `SessionForm`
-- `/home`
     - `CategoryHeader`
     - `SectionDisplay`
         - `SectionBanner`
@@ -28,6 +22,12 @@ inside of the main component you have all of this going on
             - `CategoryHomeBanner`
             - `CategorySubDisplay`
                 - `CategoryItem`
+
+- `/login`
+    - `SessionForm`
+- `/signup`
+    - `SessionForm`
+
 - `/category/:categoryId`
     - `CategoryShowBanner`
     - `CategoryShow`
