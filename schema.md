@@ -84,6 +84,7 @@ unique index on user_id,
 |   `product_id`     | integer      |   not null, foreign_key      |
 |`productable_id`     | integer       |    not null, foreign_key |
 |   `productable_type`| string      |   not null      |
+|`quantity`     | integer       |    not null |
 |`created_at`      | timestamp       |    not null |
 |`updated_at`      | timestamp       |    not null |
 
