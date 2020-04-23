@@ -10,3 +10,26 @@ Here is the structure of our components
         - `NavBar`
         - (main content here)
         - `Footer`
+
+inside of the main component you have all of this going on
+
+- `/`
+    - `HomePage`
+- `/login`
+    - `SessionForm`
+- `/signup`
+    - `SessionForm`
+- `/home`
+    - CategoryHeader
+    - SectionDisplay
+        - SectionBanner
+        - CategoryDisplay
+            -CategoryBanner
+            -CategoryItem
+
+
+
+
+
+
+    
