@@ -20,12 +20,12 @@ inside of the main component you have all of this going on
 - `/signup`
     - `SessionForm`
 - `/home`
-    - CategoryHeader
-    - SectionDisplay
-        - SectionBanner
-        - CategoryDisplay
-            -CategoryBanner
-            -CategoryItem
+    - `CategoryHeader`
+    - `SectionDisplay`
+        - `SectionBanner`
+        - `CategoryDisplay`
+            - `CategoryBanner`
+            - `CategoryItem`
 
 
 
