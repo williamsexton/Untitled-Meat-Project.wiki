@@ -42,6 +42,11 @@ inside of the main component you have all of this going on
     - `OrderIndex`
 - `/order/:orderId`
     - `OrderShow`
+
+- `/sets`
+    - `SetIndex`
+- `/sets/:setName`
+    - `SetShow`
     
 
 
