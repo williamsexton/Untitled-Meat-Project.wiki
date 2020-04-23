@@ -28,12 +28,12 @@ inside of the main component you have all of this going on
 - `/signup`
     - `SessionForm`
 
-- `/category/:categoryId`
+- `/category/:categoryName`
     - `CategoryShowBanner`
     - `CategoryShow`
         - `CategoryItem`
 
-- `/product/:product_id`
+- `/product/:productName`
     - `ProductShow`
 
 - `/checkout`
