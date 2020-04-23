@@ -99,6 +99,7 @@ POLYMORMPIC JOINS TABLE
 |   `user_id`     | integer      |   not null, foreign_key     |
 |`product_id`     | integer       |    not null, foreign_key |
 |`price`    | float       |    not null |
+|`quantity`     | integer       |    not null |
 |`created_at`           | timestamp       |    not null |
 |`updated_at`           | timestamp       |    not null |
 
@@ -144,6 +145,7 @@ unique index on [user_id, product_id]
 |   `box_id`     | integer      |   not null, foreign_key      |
 |`boxable_id`     | integer       |    not null, foreign_key |
 |   `boxable_type`| string      |   not null      |
+|`quantity`     | integer       |    not null |
 |`created_at`      | timestamp       |    not null |
 |`updated_at`      | timestamp       |    not null |
 
