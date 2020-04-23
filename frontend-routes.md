@@ -9,6 +9,7 @@ Here is the structure of our components
     - `App`
         - `NavBar`
         - (main content here)
+        - `BoxDisplay`
         - `Footer`
 
 inside of the main component you have all of this going on
@@ -32,6 +33,15 @@ inside of the main component you have all of this going on
     - `CategoryShow`
         - `CategoryItem`
 
+- `/product/:product_id`
+    - `ProductShow`
+
+- `/checkout`
+    - `CheckoutForm`
+- `/orders`
+    - `OrderIndex`
+- `/order/:orderId`
+    - `OrderShow`
     
 
 
