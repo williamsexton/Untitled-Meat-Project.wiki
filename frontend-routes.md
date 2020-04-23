@@ -40,11 +40,13 @@ inside of the main component you have all of this going on
     - `CheckoutForm`
 - `/orders`
     - `OrderIndex`
+        - `OrderItem`
 - `/order/:orderId`
     - `OrderShow`
 
 - `/sets`
     - `SetIndex`
+        - `SetItem`
 - `/sets/:setName`
     - `SetShow`
     
