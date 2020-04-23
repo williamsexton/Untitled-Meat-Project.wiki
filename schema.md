@@ -66,19 +66,6 @@ unique index on user_id,
 `has_many :prooducts(and sets) through box_inclusions`
 
 
-# `sets`
-| table-name        | data-type           | details  |
-| ------------- |:-------------:| -----:|
-| `id`            | integer       | primary-key, unique |
-| `price`           | float       | not null |
-| `name`           | string       | not null |
-|`created_at`           | timestamp       |    not null |
-|`updated_at`           | timestamp       |    not null |
-
-`belongs_to :box`
-`has_many :set inclusions`
-`has_many :products through set inclusions`
-
 # `categories`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
@@ -104,6 +91,49 @@ unique index on user_id,
 `has_many :order inclusions`
 `has_many :products through order inclusions`
 
+# `inclusions`
+| table-name        | data-type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`            | integer       | primary-key, unique |
+|   `product_id`     | integer      |   not null, foreign_key      |
+|`productable_id`     | integer       |    not null, foreign_key |
+|   `productable_type`| string      |   not null      |
+|`created_at`      | timestamp       |    not null |
+|`updated_at`      | timestamp       |    not null |
+
+POLYMORMPIC JOINS TABLE
+`belongs_to :product`
+`belongs_to :set/category/order` (polymorph)
+
+# `subscriptions`
+| table-name        | data-type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`            | integer       | primary-key, unique |
+|   `user_id`     | integer      |   not null, foreign_key     |
+|`product_id`     | integer       |    not null, foreign_key |
+|`price`    | float       |    not null |
+|`created_at`           | timestamp       |    not null |
+|`updated_at`           | timestamp       |    not null |
+
+joins table
+`belongs_to :user`
+`belongs_to :product`
+
+
+# `sets`
+| table-name        | data-type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`            | integer       | primary-key, unique |
+| `price`           | float       | not null |
+| `name`           | string       | not null |
+|`created_at`           | timestamp       |    not null |
+|`updated_at`           | timestamp       |    not null |
+
+`belongs_to :box`
+`has_many :set inclusions`
+`has_many :products through set inclusions`
+
+
 
 # `box_inclusions`
 | table-name        | data-type           | details  |
@@ -119,31 +149,6 @@ POLYMORMPIC JOINS TABLE
 `belongs_to :box`
 `belongs_to :set/product` (polymorph)
 
-# `inclusions`
-| table-name        | data-type           | details  |
-| ------------- |:-------------:| -----:|
-| `id`            | integer       | primary-key, unique |
-|   `product_id`     | integer      |   not null, foreign_key      |
-|`productable_id`     | integer       |    not null, foreign_key |
-|   `productable_type`| string      |   not null      |
-|`created_at`      | timestamp       |    not null |
-|`updated_at`      | timestamp       |    not null |
-
-POLYMORMPIC JOINS TABLE
-`belongs_to :product`
-`belongs_to :set/category/order` (polymorph)
 
 
-# `subscriptions`
-| table-name        | data-type           | details  |
-| ------------- |:-------------:| -----:|
-| `id`            | integer       | primary-key, unique |
-|   `user_id`     | integer      |   not null, foreign_key     |
-|`product_id`     | integer       |    not null, foreign_key |
-|`price`    | float       |    not null |
-|`created_at`           | timestamp       |    not null |
-|`updated_at`           | timestamp       |    not null |
 
-joins table
-`belongs_to :user`
-`belongs_to :product`
