@@ -14,6 +14,13 @@
 - `GET /api/categories/` -index page for all categories
 - `GET /api/categories/:id` -show page for a category
 
+# `products`
+- `GET /api/products/:id` -show page for a product
+
+# `box`
+- `GET /api/box` -shows the logged in user's
+- `PATCH /api/box` -edits the logged in user's box
+
 # `orders`
 - `GET /api/orders/` -index page for all a users orders
 - `GET /api/orders/:id` -show page for a single order
