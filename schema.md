@@ -71,6 +71,19 @@ unique index on user_id,
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | primary-key, unique |
 | `price`           | float       | not null |
+| `name`           | string       | not null |
+|`created_at`           | timestamp       |    not null |
+|`updated_at`           | timestamp       |    not null |
+
+`belongs_to :box`
+`has_many :set inclusions`
+`has_many :products through set inclusions`
+
+# `categories`
+| table-name        | data-type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`            | integer       | primary-key, unique |
+| `name`           | string       | not null |
 |`created_at`           | timestamp       |    not null |
 |`updated_at`           | timestamp       |    not null |
 
