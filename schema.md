@@ -37,20 +37,6 @@ has one box,
 `has_many :subscriptions`
 
 
-# `testimonials`
-| table-name        | data-type           | details  |
-| ------------- |:-------------:| -----:|
-| `id`            | integer       | primary-key, unique |
-|   `user_id`     | centered      |   not null, unique      |
-|`product_id`     | integer       |    not null, foreign_key |
-|`body`           | text       |    not null |
-|`created_at`           | timestamp       |    not null |
-|`updated_at`           | timestamp       |    not null |
-
-unique index on [user_id, product_id]
-`belongs_to :user`,
-`belongs_to :product`
-
 # `boxes`
 | table-name        | data-type           | details  |
 | ------------- |:-------------:| -----:|
@@ -117,6 +103,21 @@ POLYMORMPIC JOINS TABLE
 
 joins table
 `belongs_to :user`
+`belongs_to :product`
+
+
+# `testimonials`
+| table-name        | data-type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`            | integer       | primary-key, unique |
+|   `user_id`     | centered      |   not null, unique      |
+|`product_id`     | integer       |    not null, foreign_key |
+|`body`           | text       |    not null |
+|`created_at`           | timestamp       |    not null |
+|`updated_at`           | timestamp       |    not null |
+
+unique index on [user_id, product_id]
+`belongs_to :user`,
 `belongs_to :product`
 
 
