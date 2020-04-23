@@ -24,8 +24,15 @@ inside of the main component you have all of this going on
     - `SectionDisplay`
         - `SectionBanner`
         - `CategoryDisplay`
-            - `CategoryBanner`
-            - `CategoryItem`
+            - `CategoryHomeBanner`
+            - `CategorySubDisplay`
+                - `CategoryItem`
+- `/category/:categoryId`
+    - `CategoryShowBanner`
+    - `CategoryShow`
+        - `CategoryItem`
+
+    
 
 
 
