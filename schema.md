@@ -103,7 +103,7 @@ unique index on user_id,
 
 POLYMORMPIC JOINS TABLE
 `belongs_to :product`
-`belongs_to :set/category/order` (polymorph)
+`belongs_to :set/category/order/box` (polymorph)
 
 # `subscriptions`
 | table-name        | data-type           | details  |
