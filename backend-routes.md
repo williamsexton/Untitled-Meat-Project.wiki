@@ -1,31 +1,31 @@
-#### Backend Routes
+# Backend Routes
 
-# html 
+### `html` 
 - `GET /StaticPagesController#root`
 
-# `users`
+### `users`
 - `POST /api/users` -Creates a new User
 
-# `session`
+### `session`
 - `POST /api/session` -Logs the user in
 - `DELETE /api/session` -Logs the user out
 
-# `categories`
+### `categories`
 - `GET /api/categories/` -index page for all categories
 - `GET /api/categories/:id` -show page for a category
 
-# `products`
+### `products`
 - `GET /api/products/:id` -show page for a product
 
-# `box`
+### `box`
 - `GET /api/box` -shows the logged in user's
 - `PATCH /api/box` -edits the logged in user's box
 
-# `orders`
+### `orders`
 - `GET /api/orders/` -index page for all a users orders
 - `GET /api/orders/:id` -show page for a single order
 
-# `subscriptions`
+### `subscriptions`
 - `GET /api/subscriptions` -index page for all a user's subscriptions
 - `GET /api/subscriptions/:id` -show page for a single subscription
 - `POST /api/subscriptions` -creates a subscription 
