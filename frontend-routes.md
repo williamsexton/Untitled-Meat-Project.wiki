@@ -3,7 +3,7 @@
 
 ***
 
-###Here is the structure of our components
+### Here is the structure of our components
 
 - `Root`
     - `App`
@@ -12,7 +12,7 @@
         - `BoxDisplay`
         - `Footer`
 
-###inside of the main component you have all of this going on
+### inside of the main component you have all of this going on
 
 - `/`
     - `CategoryHeader`
