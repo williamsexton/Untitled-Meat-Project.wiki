@@ -9,3 +9,4 @@ I GOT A [SAMPLE STATE](https://github.com/williamsexton/Meat-Website-Fullstack-P
 
 I ALSO DID [FRONTEND ROUTES](https://github.com/williamsexton/Meat-Website-Fullstack-Project/wiki/frontend-routes) AND [BACKEND ROUTES](https://github.com/williamsexton/Meat-Website-Fullstack-Project/wiki/backend-routes) 
 (4/24/20)
+TO TOP IT OFF I EVEN HAVE A [MVP CHECKLIST](https://github.com/williamsexton/Meat-Website-Fullstack-Project/wiki/MVP-List)
