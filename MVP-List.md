@@ -22,3 +22,12 @@
     - Logged in users can Update/delete their subscriptions
 
 # 7. Production Readme
+# 8. Sets
+    - Requires a second polymorphic association that allows box to own set or item
+    - Subscriptions for items or sets
+# 9. Testimonials
+    - Users can create testimonials for products
+    - Users can update/delete their own testimonials
+#10. Farmers/Farms
+    - Users can own farms (a new data table)
+    - Farmers can post new products
