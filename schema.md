@@ -12,8 +12,8 @@ Welcome to the Meat-Website-Fullstack-Project wiki!
 
 user 
 index on email, index on session token
-has_many :orders, 
-has one box,
+`has_many :orders`, 
+`has_one box`,
 `has_many :subscriptions`,
 `has_many :testimonials`
 `has_many :box_products, through: :box`
