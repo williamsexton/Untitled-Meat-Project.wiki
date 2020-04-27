@@ -1,6 +1,9 @@
 ## Welcome to my fullstack project!
 For my fullstack project I'm endeavoring to make a clone of CrowdCow, a website that allows farmers to sell gourmet meats online.
 
+Check out the finished product!
+ - PLACEHOLDER FOR LINK
+
 ### Design Docs
 ##### [SCHEMA (4/21/20)](https://github.com/williamsexton/Meat-Website-Fullstack-Project/wiki/schema)
 
