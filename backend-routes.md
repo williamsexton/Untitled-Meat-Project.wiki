@@ -5,6 +5,7 @@
 
 ### `users`
 - `POST /api/users` -Creates a new User
+- `GET /api/users/:id` -shows basic user information and list of orders
 
 ### `session`
 - `POST /api/session` -Logs the user in
