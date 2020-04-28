@@ -28,7 +28,6 @@
 
 ### `subscriptions`
 - `GET /api/subscriptions` -index page for all a user's subscriptions
-- `GET /api/subscriptions/:id` -show page for a single subscription
 - `POST /api/subscriptions` -creates a subscription 
 - `PATCH` /api/subscriptions/:id` -updates a subscription
 - `DELETE /api/subscriptions/:id` -deletes a subscription
