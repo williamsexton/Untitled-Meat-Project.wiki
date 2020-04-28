@@ -27,7 +27,6 @@ index on email, index on session token
 | `id`            | integer       | primary-key, unique |
 |`description`    | text       |    not null |
 |`price`    | float       |    not null |
-|`image_url`    | string       |    not null |
 |`created_at`           | timestamp       |    not null |
 |`updated_at`           | timestamp       |    not null |
 
@@ -42,7 +41,7 @@ index on email, index on session token
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | primary-key, unique |
 |   user_id     | integer      |   not null, foreign_key      |
-| `price`           | float       | not null |
+
 |`created_at`           | timestamp       |    not null |
 |`updated_at`           | timestamp       |    not null |
 
