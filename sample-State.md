@@ -40,12 +40,14 @@
             77: {
                 id: 77,
                 price: 51.00,
-                userId: 11,    
+                userId: 11,
+                productIds: [1,2]     
                 },
             101: {
                 id: 101,
                 price: 7.00,
-                userId: 25,        
+                userId: 25, 
+                productIds: [1,2,3]        
                 },
          
         },
