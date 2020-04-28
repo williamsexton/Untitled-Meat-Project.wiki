@@ -11,7 +11,7 @@
 - `DELETE /api/session` -Logs the user out
 
 ### `categories`
-- `GET /api/categories/` -index page for all categories
+- `GET /api/categories/` -index page for all categories returns each category along with 3-6 items
 - `GET /api/categories/:id` -show page for a category
 
 ### `products`
