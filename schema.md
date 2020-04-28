@@ -27,6 +27,7 @@ index on email, index on session token
 | `id`            | integer       | primary-key, unique |
 |`description`    | text       |    not null |
 |`price`    | float       |    not null |
+|`subscription price`    | float       |    not null |
 |`created_at`           | timestamp       |    not null |
 |`updated_at`           | timestamp       |    not null |
 
@@ -97,7 +98,7 @@ POLYMORMPIC JOINS TABLE
 | `id`            | integer       | primary-key, unique |
 |   `user_id`     | integer      |   not null, foreign_key     |
 |`product_id`     | integer       |    not null, foreign_key |
-|`price`    | float       |    not null |
+
 |`quantity`     | integer       |    not null |
 |`created_at`           | timestamp       |    not null |
 |`updated_at`           | timestamp       |    not null |
