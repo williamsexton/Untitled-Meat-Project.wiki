@@ -15,10 +15,8 @@
 ### inside of the main component you have all of this going on
 
 - `/`
-    - `CategoryHeader`
-    - `SectionDisplay`
-        - `SectionBanner`
-        - `CategoryDisplay`
+    - `Header`
+       - `CategoryDisplay`
             - `CategoryHomeBanner`
             - `CategorySubDisplay`
                 - `CategoryItem`
