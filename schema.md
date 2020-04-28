@@ -26,6 +26,7 @@ index on email, index on session token
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | primary-key, unique |
 |`description`    | text       |    not null |
+|`name`    | text       |    not null |
 |`price`    | float       |    not null |
 |`subscription price`    | float       |    not null |
 |`created_at`           | timestamp       |    not null |
