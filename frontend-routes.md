@@ -15,11 +15,11 @@
 ### inside of the main component you have all of this going on
 
 - `/`
-    - `Header`
-       - `CategoryDisplay`
-            - `CategoryHomeBanner`
-            - `CategorySubDisplay`
-                - `CategoryItem`
+    - `Home`
+       - `HomeDisplay` (connected)
+            - `CategoryBanner`
+            - `CategoryDisplay` (connected)
+                - `ProductDisplay`
 
 - `/login`
     - `SessionForm`
