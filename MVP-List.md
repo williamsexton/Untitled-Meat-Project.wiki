@@ -1,6 +1,6 @@
 ### The following is a TENTATIVE list of MVPs for my upcoming fullstack project
 
-1. - [ ] **Hosting on Heroku**
+1. - [ x ] **Hosting on Heroku (4/28/2020)**
 2. - [ ] **Account Creation and Demo-login feature** (2 days)
         - [ ] basic signup signin signout functionality
         - [ ] demo login feature which allows users to access the site without creating their own login
