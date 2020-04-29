@@ -17,8 +17,8 @@
 - `/`
     - `Home`
        - `HomeDisplay` (connected)
-            - `CategoryBanner`
             - `CategoryDisplay` (connected)
+                - `CategoryBanner`
                 - `ProductDisplay`
 
 - `/login`
